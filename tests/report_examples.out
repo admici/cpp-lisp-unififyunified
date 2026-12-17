@@ -1,0 +1,15 @@
+keys
+key-rule
+t
+(table (X 3))
+no
+(table (X 3) (Y 5))
+(table (X 2))
+(table (X 2) (Y 1))
+(table)
+(table (X (u 1)))
+no
+(table (X 5) (Y) (Z (list 1 2)))
+(table)
+(table (X "X"))
+(table (X Y) (Y 5))

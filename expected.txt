@@ -1,0 +1,98 @@
+(table (X 3))
+(table (X 5))
+no
+(table (X Y) (Y 5))
+(table (X 3) (Y 5))
+(table (X 3) (Y 5))
+(table (X 1))
+no
+(table (X 3) (Y 5))
+no
+no
+no
+(table (X Y) (Y 9))
+no
+(table (X 2))
+no
+(table (X 2) (Y 1))
+(table (X 2) (Y 2))
+heads
+tails
+pair-unifier
+t
+(table (X 3) (Y 5))
+no
+append
+(1 2 3 4)
+(table (X "hello world"))
+(table (X "a\n\"b"))
+(table (X "X"))
+(table (X Y) (Y Z) (Z (list 1 2)))
+no
+no
+no
+no
+no
+(table)
+(table)
+(table (X 3) (Y 1) (Z 2))
+(table (X 2) (Y 1))
+no
+no
+(table (X "AA\t"))
+rev
+(3 2 1)
+rev
+()
+accept
+t
+(table)
+reject
+t
+no
+(table (X (u 1)))
+(table (X (u 1)))
+(table (X (u 1)))
+no
+(table (A X) (B X) (X Y))
+(table (A X) (B X) (X (u 1)))
+(table)
+no
+no
+(table)
+no
+(table)
+no
+(table (X (list Y)) (Y 5))
+discard
+t
+no
+rewrite
+t
+(table (X (list 5)) (Y 5))
+no
+cyclic
+t
+no
+t
+(table (X 1) (Y 2))
+t
+(table (X 2))
+local
+t
+no
+(table (X 2) (Y 1))
+keys
+key-rule
+t
+(table (X 3))
+no
+(table (X 3) (Y 3))
+error: Invalid unifier
+error: A unifier must have two parameters
+no
+(table (A X) (B X) (X (u 1)))
+(table (X (foo a)) (Y X))
+no
+(table (A B) (B C) (D C) (C 5))
+no

@@ -1,0 +1,11 @@
+discard
+t
+no
+no
+resolve-nested
+t
+(table (X (list 5)) (Y 5))
+no
+discard-y
+t
+no
